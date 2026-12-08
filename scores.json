@@ -43,14 +43,14 @@
  ],
  "medium": [
   {
+   "name": "John B",
+   "time": 483,
+   "date": "2026-12-08"
+  },
+  {
    "name": "Dave",
    "time": 504,
    "date": "2026-11-30"
-  },
-  {
-   "name": "John B",
-   "time": 537,
-   "date": "2026-12-08"
   },
   {
    "name": "Larry Stevens",
